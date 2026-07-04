@@ -14,3 +14,7 @@ How do you identify whether a failure is an application bug, automation bug, env
 
 "Whenever a test fails, I first analyze logs, screenshots, and reports. Then I reproduce the issue manually. If the same issue occurs manually, I investigate whether it's an application defect or an environment issue. If the application works manually but automation fails, I check locators, synchronization, framework code, and test scripts. If both application and automation are fine, I validate test data availability and correctness. Based on this analysis, I categorize the failure as an application bug, automation bug, environment issue, or test data issue before reporting it."
 Avinash Pathak
+
+git show --name-only-> show file name after commit on repository area
+git log -> show status of file after commit
+git show HEAD:Docker.txt - show all content
