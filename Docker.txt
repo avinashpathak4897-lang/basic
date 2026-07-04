@@ -1,0 +1,16 @@
+Docker
+Docker Hub ek online repository (cloud storage) hai jahan Docker images store aur share ki jaati hain.
+
+Humare project me Hybrid Automation Framework use hota hai. Framework me RemoteWebDriver configured hai aur Selenium Grid ka URL http://localhost:8080/wd/hub diya gaya hai. Jab hum mvn test execute karte hain, framework Selenium Grid ko request bhejta hai browser launch karne ke liye. Selenium Grid Docker containers ko manage karta hai aur available browser container (jaise Chrome) allocate karta hai. Browser container launch hone ke baad actual application URL adgsso.company.com open karta hai aur saare test cases us browser par execute hote hain.
+
+localhost:8080 hamare case me application URL nahi hai, balki Selenium Grid Hub ka URL hai. Application company environment me adgsso.company.com par host hai. Docker containers mainly browser execution ke liye use hote hain, jisse environment consistency, browser isolation aur parallel execution achieve hota hai.
+
+Execution flow kuch is tarah hai: mvn test → Hybrid Framework → RemoteWebDriver → Selenium Grid (localhost:8080/wd/hub) → Browser Container → adgsso.company.com.
+
+
+
+
+How do you identify whether a failure is an application bug, automation bug, environment issue, or test data issue?" show answer
+
+"Whenever a test fails, I first analyze logs, screenshots, and reports. Then I reproduce the issue manually. If the same issue occurs manually, I investigate whether it's an application defect or an environment issue. If the application works manually but automation fails, I check locators, synchronization, framework code, and test scripts. If both application and automation are fine, I validate test data availability and correctness. Based on this analysis, I categorize the failure as an application bug, automation bug, environment issue, or test data issue before reporting it."
+Avinash Pathak
